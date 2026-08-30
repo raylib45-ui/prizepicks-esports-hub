@@ -2,7 +2,7 @@
 # Rule1: Math not eye test, Rule2: Esports = more markets/less comp,
 # Rule3: Volume 31k-20k 60.1% +29.6% ROI, Rule4: Pool 80-120 lines to get 10-12 edges
 # Patch: w0nderful 20 vs 32 = no OT boost tier1 vs tier1, blowout at 60% not 70%
-Add LCS Larry Rules 1-4 model script⁠.
+
 
 import math
 from collections import defaultdict
